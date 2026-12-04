@@ -2109,7 +2109,7 @@ doorsTab:Button({
 
 doorsTab:Button({
     Title = "Abysall[汉化中文]", Desc = "和上面的Abysall是一样的 只不过是汉化版 已跟进最新上游", Icon = "shell",
-    Callback = function() run("https://raw.githubusercontent.com/AbysallRevisedversion/Abysall/refs/heads/main/Abysall", "Abysall脚本汉化") end
+    Callback = function() run("https://raw.githubusercontent.com/suif666/suif/refs/heads/main/Abysall%E6%B1%89%E5%8C%96.luau", "Abysall脚本汉化") end
 })
 
 doorsTab:Button({
@@ -2126,12 +2126,6 @@ byqTab:Button({
 byqTab:Button({
     Title = "jnkie", Desc = "依旧国外大手子制作", Icon = "shell",
     Callback = function() run("https://api.jnkie.com/api/v1/luascripts/public/d36d2b96db2abcbb0f20b5c556b53cc5260ff74db0f8bfc3bea83eaa1da7947f/download", "被遗弃脚本02") 
-end
-})
-
-byqTab:Button({
-    Title = "Cursedsaken", Desc = "个人感觉很好用02", Icon = "shell",
-    Callback = function() run("https://raw.githubusercontent.com/suif666/new/refs/heads/main/%E8%A2%AB%E9%81%97%E5%BC%83Cursedsaken.lua", "被遗弃脚本04") 
 end
 })
 
@@ -2565,6 +2559,11 @@ lazyLoad("https://raw.githubusercontent.com/suif666/testing/refs/heads/main/%E6%
 getgenv().Tabs.SGTab = sgTab
 getgenv().SutureSGTab = sgTab
 lazyLoad("https://raw.githubusercontent.com/suif666/testing/refs/heads/main/%E9%97%AA%E5%85%89%E7%A4%BA%E4%BE%8B.lua", "闪光Ragebot", sgTab, true)
+
+--方块故事 Revamp 远程（Block Tales Revamp - TexRBLX 功能移植）
+getgenv().Tabs.BTSTab = fkgsTab
+getgenv().SutureBTSTab = fkgsTab
+lazyLoad("https://raw.githubusercontent.com/suif666/testing/refs/heads/main/%E6%96%B9%E5%9D%97%E6%95%85%E4%BA%8BRevamp%E8%BF%9C%E7%A8%8B.lua", "方块故事Revamp", fkgsTab, true)
 
 
 hcyghdTab:Paragraph({
