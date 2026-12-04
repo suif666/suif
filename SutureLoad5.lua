@@ -1694,6 +1694,8 @@ local REMOTE_SPECS = {
     { url = "https://raw.githubusercontent.com/suif666/testing/refs/heads/main/esp%E7%A4%BA%E4%BE%8B.lua", desc = "ESP", autoMount = false },
     { url = "https://raw.githubusercontent.com/suif666/testing/refs/heads/main/%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%A4%BA%E4%BE%8B.lua", desc = "服务器类", autoMount = false },
     { url = "https://raw.githubusercontent.com/suif666/suif/refs/heads/main/%E5%9D%90%E6%A0%87%E4%BC%A0%E9%80%81.lua", desc = "坐标传送" },
+    -- 方块故事 Revamp（Block Tales Revamp - TexRBLX 功能移植，挂主脚本"方块故事" Tab）
+    { url = "https://raw.githubusercontent.com/suif666/testing/refs/heads/main/%E6%96%B9%E5%9D%97%E6%95%85%E4%BA%8BRevamp%E8%BF%9C%E7%A8%8B.lua", desc = "方块故事Revamp" },
     -- 黑白远程脚本（hb/*）—— 全部已重写为自实现版：
     --   不再远程加载任何混淆代码（原 slowrun 拉 pastebin 176KB 混淆、animation 拉远程解锁脚本），
     --   不再有逐帧/高频轮询。若又出现卡顿，把主脚本 getgenv().SutureDisableHB 设 true 即可全停。
