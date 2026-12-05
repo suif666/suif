@@ -1076,7 +1076,16 @@ local ycqydbpTab = scriptSec:Tab({ Title = "一场奇异的奔跑", Icon = "shel
 local gwycTab = scriptSec:Tab({ Title = "国王遗产", Icon = "shell", Locked = false })
 local hcndxfTab = scriptSec:Tab({ Title = "活出你的想法", Icon = "shell", Locked = false })
 local tfmnqTab = scriptSec:Tab({ Title = "塔防模拟器", Icon = "shell", Locked = false })
+local tjTab = scriptSec:Tab({ Title = "通缉", Icon = "shell", Locked = false })
+local mcdh2Tab = scriptSec:Tab({ Title = "木材大亨2", Icon = "shell", Locked = false })
+local bhndxfTab = scriptSec:Tab({ Title = "保护你的想法", Icon = "shell", Locked = false })
+local tljyTab = scriptSec:Tab({ Title = "逃离监狱", Icon = "shell", Locked = false })
+local czjhTab = scriptSec:Tab({ Title = "虫子进化", Icon = "shell", Locked = false })
+local xxzzTab = scriptSec:Tab({ Title = "小型战争", Icon = "shell", Locked = false })
+local blqTab = scriptSec:Tab({ Title = "暴力区", Icon = "shell", Locked = false })
+	
 
+	
 local settingsTab = win:Tab({ Title = "设置", Icon = "user", Locked = false })
 
 
@@ -2854,6 +2863,56 @@ tfmnqTab:Button({
         run("https://raw.githubusercontent.com/Ceepizz/rya/refs/heads/main/AutoProgress.lua", "塔防模拟器")
     end
 })
+
+tjTab:Button({
+    Title = "[未汉化]zenx-studios", Desc = "外网挺火", Icon = "shell",
+    Callback = function()
+        run("https://jnkie.com/loaders/zenx-studios", "通缉")
+    end
+})
+
+mcdh2Tab:Button({
+    Title = "[未汉化]Butter", Desc = "外网挺火", Icon = "shell",
+    Callback = function()
+        run("https://raw.githubusercontent.com/kode-sec/Butter/refs/heads/main/main.lua", "木材大亨2")
+    end
+})
+
+bhndxfTab:Button({
+    Title = "[未汉化]保护你的想法", Desc = "外网挺火", Icon = "shell",
+    Callback = function()
+        run("https://cdn.luaprotect.dev/u/85355b/HMJryzsgzcVzM9JF", "保护你的想法")
+    end
+})
+
+tljyTab:Button({
+    Title = "[未汉化]vex", Desc = "外网挺火", Icon = "shell",
+    Callback = function()
+        run("https://raw.githubusercontent.com/cvjhvc/vexsaken/refs/heads/main/vex-main.loader", "逃离监狱")
+    end
+})
+
+czjhTab:Button({
+    Title = "[未汉化]mythios", Desc = "外网挺火", Icon = "shell",
+    Callback = function()
+        run("https://mythios.online/api/freemium", "虫子进化")
+    end
+})
+
+xxzzTab:Button({
+    Title = "[🔑][未汉化]小型战争", Desc = "外网挺火", Icon = "shell",
+    Callback = function()
+        run("https://flowauth.net/v1/ui/2e31bcde4daddac08f93224fc3e13f97.lua", "小型战争")
+    end
+})
+
+blqTab:Button({
+    Title = "[未汉化]artheirs", Desc = "外网挺火", Icon = "shell",
+    Callback = function()
+        run("https://artheirs.xyz/api/free", "暴力区")
+    end
+})
+
 
 
 
