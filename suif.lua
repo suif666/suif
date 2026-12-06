@@ -1083,7 +1083,9 @@ local tljyTab = scriptSec:Tab({ Title = "逃离监狱", Icon = "shell", Locked =
 local czjhTab = scriptSec:Tab({ Title = "虫子进化", Icon = "shell", Locked = false })
 local xxzzTab = scriptSec:Tab({ Title = "小型战争", Icon = "shell", Locked = false })
 local blqTab = scriptSec:Tab({ Title = "暴力区", Icon = "shell", Locked = false })
-	
+local nzyhhyTab = scriptSec:Tab({ Title = "gb/内脏与黑火药", Icon = "shell", Locked = false })
+local emxTab = scriptSec:Tab({ Title = "恶魔学", Icon = "shell", Locked = false })
+local ChainTab = scriptSec:Tab({ Title = "Chain", Icon = "shell", Locked = false })
 
 	
 local settingsTab = win:Tab({ Title = "设置", Icon = "user", Locked = false })
@@ -1975,6 +1977,16 @@ toolTab:Button({
 })
 
 toolTab:Button({
+    Title = "dex++汉化", Desc = "自选汉化", Icon = "shell",
+    Callback = function() run("https://github.com/czp86263-del/Dex-RE-/releases/download/Dex/Dex.RE++.lua", "dex++汉化") end
+})
+
+toolTab:Button({
+    Title = "mdex", Desc = "dex的其他版本", Icon = "shell",
+    Callback = function() run("https://raw.githubusercontent.com/infyiff/backup/main/dex.lua", "mdex") end
+})
+
+toolTab:Button({
     Title = "iy汉化", Desc = "infiniteyield的汉化版 功能可能不会和原版同步", Icon = "shell",
     Callback = function() run("https://raw.githubusercontent.com/suif666/suif/refs/heads/main/config/iy%E6%B1%89%E5%8C%96%E7%89%88", "iy汉化") end
 })
@@ -1982,6 +1994,21 @@ toolTab:Button({
 toolTab:Button({
     Title = "iy原版[英文]", Desc = "顾名思义", Icon = "shell",
     Callback = function() run("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source", "iy原版") end
+})
+
+toolTab:Button({
+    Title = "忍者键盘", Desc = "顾名思义", Icon = "shell",
+    Callback = function() run("https://raw.githubusercontent.com/AFKZxc/ERT.MAIN/main/DMK.lua", "键盘") end
+})
+
+toolTab:Button({
+    Title = "f3x", Desc = "顾名思义", Icon = "shell",
+    Callback = function() run("https://raw.githubusercontent.com/pl11451481mvcxz/XvPxOL/refs/heads/main/F3X%20gui.lua", "f3x工具") end
+})
+
+toolTab:Button({
+    Title = "计算机", Desc = "数学家附身", Icon = "shell",
+    Callback = function() run("https://raw.githubusercontent.com/GhostPlayer352/Test4/refs/heads/main/Calculator", "计算机") end
 })
 
 -- ==================== 屏蔽购买弹窗（IY 同款做法）====================
@@ -2244,6 +2271,21 @@ fescriptTab:Button({
     end
 })
 
+fescriptTab:Button({
+    Title = "scp096 fe", Desc = "仅支持r6服务器", Icon = "shell",
+    Callback = function()
+        run("https://rawscripts.net/raw/Universal-Script-FE-SCP-096-36948", "scp096")
+    end
+})
+
+
+fescriptTab:Button({
+    Title = "假延迟", Desc = "燃尽了", Icon = "shell",
+    Callback = function()
+        run("https://rawscripts.net/raw/Universal-Script-Egor-simple-ui-91106", "假延迟")
+    end
+})
+
 
 tyscriptTab:Button({
     Title = "飞行V3", Desc = "顾名思义", Icon = "shell",
@@ -2435,6 +2477,49 @@ gnjbTab:Button({
         run("https://raw.githubusercontent.com/Yungengxin/roblox/refs/heads/main/Rb-Hub", "Rb脚本")
     end
 })
+
+gnjbTab:Button({
+    Title = "ROB脚本", Desc = "国内脚本 群[待添加]", Icon = "shell",
+    Callback = function()
+        run("https://raw.githubusercontent.com/Zyb150933/ROB/refs/heads/main/ROB.V2", "ROB脚本")
+    end
+})
+
+gnjbTab:Button({
+    Title = "窗脚本", Desc = "国内脚本 群[待添加]", Icon = "shell",
+    Callback = function()
+        run("https://githubusercontent.com/pl11451481mvcxz/chuangjiaobenzhongxin/raw/refs/heads/main/Script.lua", "窗脚本")
+    end
+})
+
+gnjbTab:Button({
+    Title = "XK脚本", Desc = "国内脚本 群[待添加]", Icon = "shell",
+    Callback = function()
+        run("https://github.com/devslopo/DVES/raw/main/XK%20Hub", "XK脚本")
+    end
+})
+
+gnjbTab:Button({
+    Title = "落叶脚本", Desc = "国内脚本 群[待添加]", Icon = "shell",
+    Callback = function()
+        run("https://raw.githubusercontent.com/krlpl/Deciduous-center-LS/main/%E8%90%BD%E5%8F%B6%E4%B8%AD%E5%BF%83%E6%B7%B7%E6%B7%86.txt", "落叶脚本")
+    end
+})
+
+gnjbTab:Button({
+    Title = "落叶脚本", Desc = "国内脚本 群[961626866]", Icon = "shell",
+    Callback = function()
+        run("https://raw.githubusercontent.com/krlpl/Deciduous-center-LS/main/%E8%90%BD%E5%8F%B6%E4%B8%AD%E5%BF%83%E6%B7%B7%E6%B7%86.txt", "落叶脚本")
+    end
+})
+
+gnjbTab:Button({
+    Title = "沙脚本", Desc = "国内脚本 群[961626866]", Icon = "shell",
+    Callback = function()
+        run("https://raw.githubusercontent.com/Yb666TX-Free-YDYS/main/ShuHUB.lua", "沙脚本")
+    end
+})
+
 
 --范围远程
 getgenv().Tabs.RangeTab = FwTab          -- 这里换成你实际创建的 Tab 变量名
@@ -2823,9 +2908,44 @@ zqzcTab:Button({
 })
 
 zqzcTab:Button({
-    Title = "[🔑][未汉化]最强战场", Desc = "字面意思 可以挂机刷人头", Icon = "shell",
+    Title = "[🔑]自动农场02", Desc = "上面用不了的用这个", Icon = "shell",
     Callback = function()
-        run("https://api.jnkie.com/api/v1/luascripts/public/bd4d4dab8e75f0888883bcbd48246c23037639f756120d2fc14946d4169140c2/download", "最强战场")
+        run("https://gitlab.com/zkay404-group/ProjectYielding/-/raw/main/ZKPublicFarm", "自动农场02")
+    end
+})
+
+zqzcTab:Button({
+    Title = "[🔑][未汉化]vexonhub", Desc = "挺好用的", Icon = "shell",
+    Callback = function()
+        run("https://raw.githubusercontent.com/DiosDi/VexonHub/refs/heads/main/VexonHub", "vexonhub")
+    end
+})
+
+zqzcTab:Button({
+    Title = "[未汉化]phantasm", Desc = "挺好用的02", Icon = "shell",
+    Callback = function()
+        run("https://raw.githubusercontent.com/ke9460394-dot/ugik/refs/heads/main/phantasm.lua", "phantasm")
+    end
+})
+
+zqzcTab:Button({
+    Title = "远程攻击", Desc = "可以远程殴打敌人", Icon = "shell",
+    Callback = function()
+        run("https://rawscripts.net/raw/The-Strongest-Battlegrounds-SION-ELTNAM-ATLASIA-61168", "远程攻击")
+    end
+})
+
+zqzcTab:Button({
+    Title = "远程攻击", Desc = "可以远程殴打敌人", Icon = "shell",
+    Callback = function()
+        run("https://rawscripts.net/raw/The-Strongest-Battlegrounds-SION-ELTNAM-ATLASIA-61168", "远程攻击")
+    end
+})
+
+zqzcTab:Button({
+    Title = "虚空秒杀", Desc = "把敌人拉到虚空", Icon = "shell",
+    Callback = function()
+        run("https://pastefy.app/REPoaFWC/raw", "虚空秒杀")
     end
 })
 
@@ -2871,6 +2991,13 @@ tjTab:Button({
     end
 })
 
+tjTab:Button({
+    Title = "nf通缉", Desc = "缝的别人开源的 若游戏更新的话可能不会及时适配", Icon = "shell",
+    Callback = function()
+        run("https://raw.githubusercontent.com/suif666/testing/refs/heads/main/nf%E9%80%9A%E7%BC%89.lua", "nf通缉")
+    end
+})
+
 mcdh2Tab:Button({
     Title = "[未汉化]Butter", Desc = "外网挺火", Icon = "shell",
     Callback = function()
@@ -2913,9 +3040,25 @@ blqTab:Button({
     end
 })
 
+nzyhhyTab:Code({
+    Title = "清风",
+    Code = "--清风脚本\n--等我找找。。",
+    CanCopied = true,
+})
 
+emxTab:Button({
+    Title = "NF恶魔学", Desc = "缝的别人开源的 若游戏更新的话可能不会及时适配", Icon = "shell",
+    Callback = function()
+        run("https://raw.githubusercontent.com/suif666/testing/refs/heads/main/nf%E6%81%B6%E9%AD%94%E5%AD%A6.lua", "nf恶魔学")
+    end
+})
 
-
+ChainTab:Button({
+    Title = "NF-Chain", Desc = "缝的别人开源的 若游戏更新的话可能不会及时适配", Icon = "shell",
+    Callback = function()
+        run("https://raw.githubusercontent.com/suif666/testing/refs/heads/main/nf%20Chain.lua", "nf-Chain")
+    end
+})
 
 
 -- UI设置
